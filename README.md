@@ -6,6 +6,7 @@
 
 <div align="center">
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2563eb)](https://iclr.cc/)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.37181-b31b1b)](https://arxiv.org/abs/2609.37181)
 [![Project Page](https://img.shields.io/badge/Project-Page-6b46c1)](https://opendrivelab.com/EgoHumanoid-V2/)
 [![Video](https://img.shields.io/badge/Video-Overview-ea4335)](https://opendrivelab.com/EgoHumanoid-V2/assets/videos/project-overview-v14.mp4)
@@ -14,6 +15,10 @@
 [![Email](https://img.shields.io/badge/Contact-Email-6b46c1)](mailto:cj65000816081@gmail.com)
 
 </div>
+
+<p align="center">
+  <strong>🎉 Accepted to ICLR 2027!</strong>
+</p>
 
 <p align="center">
   <strong>🤖 Human-to-humanoid skill transfer for coordinated whole-body loco&#8209;manipulation.</strong>
@@ -602,11 +607,11 @@ The client starts paused. Use the controller's keyboard workflow to initialize a
 If you use this work, please cite:
 
 ```bibtex
-@article{chen2026egohumanoidv2,
+@inproceedings{chen2027egohumanoidv2,
   title={{EgoHumanoid-V2}: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation},
   author={Chen, Jin and Jiang, Yiming and Xu, Chongyang and Shi, Modi and Peng, Shijia and Chen, Li and Li, Tianyu and Xu, Mu and Chen, Yilun and Hoi, Steven and Li, Hongyang},
-  journal={arXiv preprint arXiv:2609.37181},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 ```
 
